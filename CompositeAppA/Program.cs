@@ -11,7 +11,7 @@ namespace CompositeApp
         static void Main(string[] args)
         {
             // Build the tree using the Component type everywhere
-            IFileSystemItem root = new Folder("C:");
+            IFileSystemItem root = new Folder("C:"); 
             IFileSystemItem documents = new Folder("Documents");
             ((Folder)documents).Add(new File("Resume.docx", 24_000));
             ((Folder)documents).Add(new File("CoverLetter.docx", 12_000));
